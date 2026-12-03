@@ -1,0 +1,8 @@
+{
+  "name": " Smart Laundry Indonesia",
+  "description": "Marketplace laundry terpercaya dengan sistem timbangan transparan, pembayaran QRIS Escrow, serta manajemen Mitra Outlet dan Super Admin oleh PT Smart Laundry Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
